@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Exports (generated at runtime)
+~/.math-physics-tutor/exports/
+~/.math-physics-tutor/visualizations/*.png
+~/.math-physics-tutor/visualizations/*.svg
+
+# Session data (user-specific)
+sessions/
+questions/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.local
